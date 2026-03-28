@@ -1,0 +1,11 @@
+com\patient\management\dto\ApiResponse.class
+com\patient\management\dto\PatientDTO.class
+com\patient\management\config\LoggingInterceptor.class
+com\patient\management\config\WebConfig.class
+com\patient\management\repository\PatientRepository.class
+com\patient\management\entity\Patient.class
+com\patient\management\controller\PatientController.class
+com\patient\management\service\PatientService.class
+com\patient\management\exception\GlobalExceptionHandler.class
+com\patient\management\PatientManagementApplication.class
+com\patient\management\exception\ResourceNotFoundException.class
